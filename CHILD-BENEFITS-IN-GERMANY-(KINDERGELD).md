@@ -10,7 +10,7 @@ Kindergeld, or child benefit, is a standardized monthly payment provided to all 
 
 ## WHO IS ENTITLED TO CLAIM KINDERGELD?
 
-Any tax-paying resident of Germany with a child younger than 18 years or 25 years ([exceptional cases](https://github.com/Bhavanavenkataraju/portfolio/wiki/_new#_WHAT_IF_MY_CHILD_IS_ABOVE_18_YEARS?)) in their household is entitled to Kindergeld. Even as an ex-pat, you receive Kindergeld, if you have a valid residence permit.  However, you should not be receiving any other similar benefit from your home country.
+Any tax-paying resident of Germany with a child younger than 18 years or 25 years ([exceptional cases] (https://github.com/Bhavanavenkataraju/portfolio/wiki/CHILD-BENEFITS-IN-GERMANY-(KINDERGELD)#what-if-my-child-is-above-18-years)) in their household is entitled to Kindergeld. Even as an ex-pat, you receive Kindergeld, if you have a valid residence permit.  However, you should not be receiving any other similar benefit from your home country.
 
 Kindergeld can be claimed by either a:
 * Single/Married Parent
@@ -51,14 +51,14 @@ Other documents to submit include:
 Additionally, you need to complete the [Appendix: Child](https://www.arbeitsagentur.de/datei/kg1-e-anlagekind_ba014065.pdf) form for every child you are applying. The form is pretty straightforward and is self-explanatory.
 
 ## HOW LONG DOES IT TAKE TO PROCESS THE APPLICATION?
-After submitting the application, it usually takes between three weeks and two months for the application to be assessed. If approved, you should receive a letter from the Family benefits office (Familienkasse) and the amount will flow every month into your bank account and if denied, the letter should explain the reason for rejection and you will have specific time period to appeal or submit the required documents for approval.
+After submitting the application, it usually takes between three weeks and two months for the application to be assessed. If approved, you should receive a letter from the Family benefits office (Familienkasse) and the amount will flow every month into your bank account and if denied, the letter should explain the reason for rejection and you will have a specific time period to appeal or submit the required documents for approval.
 
 ## IS KINDERGELD TAXABLE IN GERMANY?
 No, Kindergeld is tax-free in Germany. However, one must file a tax declaration each year to benefit from other tax savings, such as childcare expenses and school fees.
-When declaring your taxes, the tax authorities (Finanzamt) will compare the amount of child benefits you have received to the potential tax-free child allowance (Kinderfreibetrag) you are entitled to. As of 2021, this is 5460 euros per child for a married couple or 4095 euros for a single parent.
+When declaring your taxes, the tax authorities (Finanzamt) will compare the number of child benefits you have received to the potential tax-free child allowance (Kinderfreibetrag) you are entitled to. As of 2021, this is 5460 euros per child for a married couple or 4095 euros for a single parent.
 
 ## HOW TO CANCEL KINDERGELD?
-Once your employment ends, you or your children leave Germany, you must notify the agency that pays you Kindergeld to stop the payments. Failure to make such notification, will give raise to claims for repayment of any amounts improperly received.
+Once your employment ends, you or your children leave Germany, you must notify the agency that pays you Kindergeld to stop the payments. Failure to make such notification will give rise to claims for repayment of any amounts improperly received.
 
 ## REFERENCES
 For more information on Kindergeld, visit [Arbeit für Agentur information sheet ](https://www.arbeitsagentur.de/datei/kg2-e-merkblattkindergeld_ba014317.pdf)from the Bundesagentur für Arbeit.
