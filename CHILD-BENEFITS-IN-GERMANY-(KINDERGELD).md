@@ -58,7 +58,7 @@ No, _Kindergeld_ is tax-free in Germany. However, one must file a tax declaratio
 When declaring your taxes, the tax authorities (Finanzamt) will compare the number of child benefits you have received to the potential tax-free child allowance (Kinderfreibetrag) you are entitled to. As of 2021, this is 5460 euros per child for a married couple or 4095 euros for a single parent.
 
 ## HOW TO CANCEL KINDERGELD?
-Once your employment ends, you or your children leave Germany, you must notify the agency that pays you Kindergeld to stop the payments. Failure to make such notification will give rise to claims for repayment of any amounts improperly received.
+Once your employment ends, you or your children leave Germany, you must notify the agency that pays you _Kindergeld_ to stop the payments. Failure to make such notification will give rise to claims for repayment of any amounts improperly received.
 
 ## REFERENCES
-For more information on Kindergeld, visit [Arbeit für Agentur information sheet ](https://www.arbeitsagentur.de/datei/kg2-e-merkblattkindergeld_ba014317.pdf)from the Bundesagentur für Arbeit.
+For more information on _Kindergeld_, visit [Arbeit für Agentur information sheet ](https://www.arbeitsagentur.de/datei/kg2-e-merkblattkindergeld_ba014317.pdf)from the Bundesagentur für Arbeit.
