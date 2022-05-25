@@ -13,7 +13,7 @@ The following checklist helps to ensure a fluent mapping process:
 
     Divide your mapping area into zones by dividing your object into sections containing one dataset each. Map as much as possible within a single dataset floor to reduce the time during post-processing and dataset alignment stages.
 
-Note: One mapping session should not exceed 45 minutes.
+  > _**Note: One mapping session should not exceed 45 minutes.**_
 
 * **Avoid Pedestrians and Spectators**
 
