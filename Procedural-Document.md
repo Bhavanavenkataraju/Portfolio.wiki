@@ -26,3 +26,45 @@ In this document, assume we are ordering an iPhone 12 max pro smartphone.
 
 > _**Note: Related items are shown below the product for your reference.**_
 
+3. Add to the cart
+* To add the items, click on the cart. This will add the item to the cart.
+
+![image](https://user-images.githubusercontent.com/105704721/170285703-ecd8688c-44fd-471b-a8dc-481dfef9682e.png)
+
+* Mouse over the cart icon, on the top right corner of the page, and click Checkout now.
+
+![image](https://user-images.githubusercontent.com/105704721/170285799-ac92d75d-2dd8-45bd-bcdb-d38c669cffeb.png)
+
+> _**Note: You can add or remove the items in the shopping cart as per your requirements.**_
+
+4. Create an account or Log in 
+* Click Register now to create a new account or login with the existing account.
+* To login using the customer account, click Join Now.
+
+![image](https://user-images.githubusercontent.com/105704721/170285896-ad6e72a3-5442-4760-b6e3-12ebb2256609.png)
+ 
+> _**Note: The site also allows you to login with your Google or Facebook credentials.  **_
+
+5. Enter the details
+* Enter the details such as name, delivery address, place, and pin code, for the items to be delivered.
+* Click Continue and choose your payment method.
+
+![image](https://user-images.githubusercontent.com/105704721/170286055-911b4175-7181-4fef-87a6-1e7e142ec9bb.png)
+
+6. Select the payment method
+* Choose the desired payment method to make the payment. Select a Credit card to pay using a credit or a VISA master card.
+
+![image](https://user-images.githubusercontent.com/105704721/170286128-0a4c7d3a-4116-46ad-ab91-b2027b000974.png)
+ 
+7. Review the order
+* Check the summary of the page details such as the amount to be paid, address, estimated delivery date, and delivery costs and click Go ahead and pay.
+
+![image](https://user-images.githubusercontent.com/105704721/170286178-ecac56f8-21cb-437b-b7f4-ecfb6cfdff54.png)
+ 
+8. Enter the card details
+* Enter the details such as card number, expiry date, CVC, and cardholder name, and click Pay.
+
+![image](https://user-images.githubusercontent.com/105704721/170286220-07d181c3-cf97-4744-a657-209aa69dbf90.png)
+ 
+An order confirmation email along with the estimated delivery time will be sent to the registered mail address. 
+
