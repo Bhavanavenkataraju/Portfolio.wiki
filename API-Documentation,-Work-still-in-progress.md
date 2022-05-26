@@ -4,7 +4,7 @@ Retrieves the names and IDs of restaurants in the specified postal code.
 
 ## URL
 
-`GET https://apipheny.io/support`
+`GET https://api.example.com
 
 ## Query Parameters
 
