@@ -1,4 +1,4 @@
-# How to prepare a site before mapping with any Mobile Mapping System?
+# How to prepare a site before mapping with the NavVis M6?
 This instruction explains how to prepare a site before mapping, and maintain the agreed mapping schedule, thus generating high-quality data.
 
 ## Pre-mapping checklist to ensure a fluent mapping process
