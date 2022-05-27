@@ -10,7 +10,7 @@ _Kindergeld_, or child benefit, is a standardized monthly payment provided to al
 
 ## WHO IS ENTITLED TO CLAIM KINDERGELD?
 
-Any tax-paying resident of Germany with a child younger than 18 years or 25 years [exceptional cases](https://github.com/Bhavanavenkataraju/portfolio/wiki/CHILD-BENEFITS-IN-GERMANY-(KINDERGELD)#what-if-my-child-is-above-18-years) in their household is entitled to _Kindergeld_. Even as an ex-pat, you receive _Kindergeld_, if you have a valid residence permit.  However, you should not be receiving any other similar benefit from your home country.
+Any tax-paying resident of Germany with a child younger than 18 years or 25 years [exceptional cases](https://github.com/Bhavanavenkataraju/portfolio/wiki/Information-article#what-if-my-child-is-above-18-years) in their household is entitled to _Kindergeld_. Even as an ex-pat, you receive _Kindergeld_, if you have a valid residence permit.  However, you should not be receiving any other similar benefit from your home country.
 
 _Kindergeld_ can be claimed by either a:
 * Single/Married Parent
