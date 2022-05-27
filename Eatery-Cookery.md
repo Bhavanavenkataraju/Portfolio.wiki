@@ -1,4 +1,4 @@
-Hello all  & Welcome to our channel **EATERY COOKERY!**
+Hello all  & Welcome to my channel **EATERY COOKERY!**
 
 On **EATERY COOKERY** you'll find _DELICIOUS & EASY_ Indian veg & nonveg recipes!
 
