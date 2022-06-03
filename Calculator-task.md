@@ -18,11 +18,11 @@ The result of the calculation is displayed on the screen.
 ## Example ##
 
 You want the result of how much is 6+4. To find the result:
-1. Enter the number (6)
+1. Enter the number (6).
 2. Choose the + button.
-3. Enter the second number 
+3. Enter the second number (4).
 4. Choose the = button.
 
-The calculator shows the result (10)
+The calculator shows the result (10).
 
 
