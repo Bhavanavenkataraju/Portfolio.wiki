@@ -1,4 +1,4 @@
-# How to prepare a site before mapping with the NavVis M6?
+# How to prepare a site before mapping with a Mobile System?
 This instruction explains how to prepare a site before mapping, and maintain the agreed mapping schedule, thus generating high-quality data.
 
 ## Pre-mapping checklist to ensure a fluent mapping process
@@ -27,4 +27,4 @@ The following checklist helps to ensure a fluent mapping process:
 
     Ensure proper lighting to obtain better quality images. Turn on the lights and allow natural lighting by opening the curtains or by deactivating the solar shading. Furthermore, turn off motion-activated lights and provide additional lighting in dark areas. Overexposure to sunlight may also depreciate the image quality. For example, during sunrise or sunset.
 
-You are now ready to map your space with the NavVis M6 Mobile Mapping System. Happy Mapping! 
+You are now ready to map your space with the Mobile Mapping System. Happy Mapping! 
